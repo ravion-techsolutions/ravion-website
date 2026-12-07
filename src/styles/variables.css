@@ -1,0 +1,56 @@
+:root {
+  /* Brand palette */
+  --navy: #0d1b2a;
+  --navy-deep: #07111f;
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --blue-light: #60a5fa;
+  --gold: #f4a261;
+  --white: #ffffff;
+
+  /* Typography */
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-label: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 820px;
+  --section-pad: 7rem;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur: 0.25s;
+
+  /* Light theme surfaces (default) */
+  --bg: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-elevated: #ffffff;
+  --bg-inset: #eef2f7;
+  --text: #0d1b2a;
+  --text-soft: #1e293b;
+  --text-muted: #52627a;
+  --text-faint: #7b8aa1;
+  --border: #e4e9f2;
+  --border-strong: #d3dced;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-contrast: #ffffff;
+  --primary-soft: #eff4ff;
+  --primary-soft-border: #d8e4ff;
+  --accent-text: #2563eb;
+
+  --shadow-sm: 0 1px 2px rgba(13, 27, 42, 0.06);
+  --shadow: 0 10px 30px -12px rgba(13, 27, 42, 0.16);
+  --shadow-lg: 0 30px 60px -24px rgba(13, 27, 42, 0.28);
+  --shadow-blue: 0 18px 40px -16px rgba(37, 99, 235, 0.45);
+
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(13, 27, 42, 0.08);
+
+  color-scheme: light;
+}
