@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="footer__grid">
           <div className="footer__brand-col">
             <Link to="/#home" className="brand" aria-label="Ravion Technologies — home">
-              <span className="brand__mark" aria-hidden="true">R</span>
+              <img src="/logo.png" alt="" className="brand__logo" aria-hidden="true" />
               <span className="brand__text">
                 Ravion
                 <small>Technologies</small>

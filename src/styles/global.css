@@ -297,6 +297,15 @@ ul {
   font-weight: 800;
 }
 
+.brand__logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 8px 18px -8px rgba(37, 99, 235, 0.5);
+}
+
 .brand__text small {
   display: block;
   font-family: var(--font-label);
@@ -2837,11 +2846,13 @@ ul {
 .reveal-stagger.is-visible > *:nth-child(10) { transition-delay: 0.56s; }
 
 /* Brand micro-interaction */
-.brand__mark {
+.brand__mark,
+.brand__logo {
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 
-.brand:hover .brand__mark {
+.brand:hover .brand__mark,
+.brand:hover .brand__logo {
   transform: rotate(-6deg) scale(1.06);
 }
 
